@@ -4,17 +4,45 @@ Having a Public Website is a minimum requirement for most Companies and Enterpri
 
 It is many Low or No Code Website hosting services that cater to this customer segment. We often see that when the page is visited infrequently, the first load time may be very high. This is usually because the host have to spin up the instance first. A different key problem with many of these, is that they have low - but annoying - operational cost. From a business point of view, the time saving of these services offer more than offsets the cost, but they may not be a good choice for projects with limited financial budgets, but high time budgets (free labour). 
 
-## Background
+## Situational Statement
 
 According to the [6 Pillars of the AWS Well Architected Framework](https://aws.amazon.com/blogs/apn/the-6-pillars-of-the-aws-well-architected-framework/) the CMTr Public Website is designed for Reliability and Cost Optimisation. Reliability in regards to user facing uptime and Cost Optimisation in regards to infrastructure cost (the time spent developing and maintaining it is not considered as this is hobby time).
 
+### Architectural Situational Statement
+
 It is currently a combination of:
-* a Node Express.JS web server for rendering
-* a Github Repository for Content Management 
-* a Web Crawler Utility to convert the dynamic page to a flat static web service. 
-* AWS S3 Static Hosting with AWS Route 53 Routing (and previously CloudFront for HTTPS)
+* a Node Express.JS web server for rendering and content testing
+* a Github Repository for Content Management with a content three builder
+* a Web Crawler Utility to scrape the web server to static files and modifying URL endpoints to satisfy static hosting  
 * a bash CI/CD Pipeline to monitor applicable Github Repositories for changes and push to production.
-  
+* AWS S3 Static Hosting with AWS Route 53 Routing (and previously CloudFront for HTTPS)
+
+It currently consist of 4 Github Repositories with the following primary functions and responsibilities:
+* [page-crawler](https://github.com/cmtr/page-crawler)
+	* **Function:** Crawls, scrapes and converts a dynamic web page to static files which can be hosted on a static file hosting service.
+	* **Language:** JavaScript, Node.JS
+* [public](https://github.com/cmtr/public)
+	* **Function:**
+	* **Language:** JavaScript, Node.JS, Express.JS, HTML, EJS
+* [cms-public](https://github.com/cmtr/cms-public)
+	* **Function:** 
+	* **Language:** JSON, JavaScript, Node.JS
+* [public-deploy](https://github.com/cmtr/public-deploy)
+	* **Function:**
+	* **Language:** Bash
+
+
+### Architecture Requirements
+
+| Pillar | |
+| --- | --- |
+| Operational Excellence | |
+| Security | |
+| Reliability | |
+| Performance Efficiency | |
+| Cost Optimisation | |
+| Sustainability | |
+
 
 # Project Charter
 

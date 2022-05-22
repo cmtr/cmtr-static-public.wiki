@@ -11,7 +11,10 @@
 
 # Scenarios
 
+### Prospect Client Evaluating Company Technical Competence
+The **Business Owner** is actively pursuing a commercial opportunity to provide technical advisory services to a company they have not previously worked with. The **Prospective Client** has heard the sales pitch, but have doubts whether it is just nice words or substance. The **Business Owner** tells the **Prospective Client** to have a look at some of the publications
 
+###
 
 # Requirements
 

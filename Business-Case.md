@@ -8,6 +8,10 @@ It is many Low or No Code Website hosting services that cater to this customer s
 
 According to the [6 Pillars of the AWS Well Architected Framework](https://aws.amazon.com/blogs/apn/the-6-pillars-of-the-aws-well-architected-framework/) the CMTr Public Website is designed for Reliability and Cost Optimisation. Reliability in regards to user facing uptime and Cost Optimisation in regards to infrastructure cost (the time spent developing and maintaining it is not considered as this is hobby time).
 
+### Product Situational Statement
+
+#### Assessment
+
 ### Architectural Situational Statement
 
 It is currently a combination of:
@@ -21,27 +25,49 @@ It currently consist of 4 Github Repositories with the following primary functio
 * [page-crawler](https://github.com/cmtr/page-crawler)
 	* **Function:** Crawls, scrapes and converts a dynamic web page to static files which can be hosted on a static file hosting service.
 	* **Language:** JavaScript, Node.JS
+	* **Assessment:** Needs refactoring or replacement
+		* The functionality has its origin as a Spike - for testing out some concepts - and has never been intended for production. 
+		* Accordingly none of the functionality is documented.
+		* The scripts uses custom logic which could be replaced by base Node functionality or library frameworks.
+		* The maintainability and extendability of the functionality is low and could cause a security risk if not run in very isolated environments. 
 * [public](https://github.com/cmtr/public)
-	* **Function:**
+	* **Function:** Represents the View and Controller of the MVC-pattern as well as Static Content Host. 
 	* **Language:** JavaScript, Node.JS, Express.JS, HTML, EJS
+	* **Assessment:** Needs enhancement
+		* 
 * [cms-public](https://github.com/cmtr/cms-public)
-	* **Function:** 
+	* **Function:** Represents the Model of the MVC-pattern
 	* **Language:** JSON, JavaScript, Node.JS
+	* **Assessment:** Needs refactoring or replacement
+		* The Model has an accidental architecture and design. It start by decomposing a web site template, separating the content from the presentation. As new pages was added, the original single file was split into several files with logic combining them. This further was extended to include the import of text (Markdown) files. 
+		* The complexity of the Model have grown as the content have grown. This is making it more and more difficult to extend.
+		* The logic to build the three has been written using functional programming without documentation. This has allowed for problems to be solved as the occurred, but have left the transformation as whole of it totally obfuscated. 
+		* The Github Repository solution is a good and cheap way to get out the door, but becomes too difficult to manage when the amount of data grows. It should be replaced with a NoSQL database.
 * [public-deploy](https://github.com/cmtr/public-deploy)
-	* **Function:**
+	* **Function:** Checks for changes to the Main Branches of the above repositories, and on change do a complete scrape of a new local instance.
 	* **Language:** Bash
+	* **Assessment:** Needs replacement
+		* The current Bash Script does achieve its objective when it is triggered from the correct folder on a computer with the right folder setup and AWS Client installed and configured with correct credentials
+		* The script is designed to run as a chron job on a dedicated build server, but this functionality has not been tested
+		* The script will always upload all the files to the Production AWS S3 repository. This causes additional traffic and results in orphan files - pages or images - in the AWS S3 bucket which could be accessed (if you knew about them).
+		* Does not support deleting pages
+
+#### Assessment
+
 
 
 ### Architecture Requirements
 
-| Pillar | |
-| --- | --- |
-| Operational Excellence | |
-| Security | |
-| Reliability | |
-| Performance Efficiency | |
-| Cost Optimisation | |
-| Sustainability | |
+According to the [6 Pillars of the AWS Well Architected Framework](https://aws.amazon.com/blogs/apn/the-6-pillars-of-the-aws-well-architected-framework/) and [Product Requirements](https://github.com/cmtr/cmtr-static-public/wiki/Product-Requirements) the solution should have the following design priorities.
+
+| Pillar | Priority | Reasoning |
+| --- | :---: | --- |
+| Operational Excellence | **High** | The solution should require minimal operational involvement and no day-to-day activities. |
+| Security | **Low** | All content is public and suppliers have limits associated with the (free) processing resources. The consequences of an attack is low. |
+| Reliability | **High** | Visitors may be infrequent and first time visitors. It is important to provide a positive first impression. There may not be a chance for a second. |
+| Performance Efficiency | **Low** | The user facing reliability is high and performance is important to provide an outward facing good experience. The same curtesy is not afforded to the maintainers and developers of the solution. The frequency of update is low, as is the time of a update to become live. |
+| Cost Optimisation | **High** | Time for developing the solution is valued low (hobby), but the cost of operating is valued high. The solution should have little to no operational costs in case it is shelved for extended periods.  |
+| Sustainability | **Medium** | Not a priority in itself, but partly a consequence of the Cost Optimisation priority. Shared resources should be used where possible and beneficial. |
 
 
 # Project Charter
@@ -61,7 +87,10 @@ Document, Design, Develop and Deploy a Continuous Integration and Continuous Dep
 
 ### Out of Scope
 * Database - The project will not extend the current implementation to include a Database
-** The current implementation of the CMS System do not have a Database backing the content. 
+	* The current implementation of the CMS System do not have a Database backing the content. 
+* Identity Access Management - The
+	* The current implementation of the CMS and Deployment system is protected by Github and AWS Access Management. 
+
 
 ## Responsibilities
 

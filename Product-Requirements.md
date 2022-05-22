@@ -33,7 +33,7 @@ The following details the high level Business and Stakeholder requirements to th
 | --- | --- | --- | --- | --- | --- | --- |
 |1|Business Owner|to be able to publicly showcase how we are, what we stand for, and why we exist|both people familiar and unfamiliar with us have an opportunity to know us.| Accept | Done |Pre-existing Functionality |
 |2|Business Owner|to detailed show case the expertise of company | existing and potential clients can feel assured that there is substance to our promises | Accepted | Done | Pre-existing Functionality |
-|3|Business Owner|to detailed show case the expertise and experience of our employees | existing and potential clients can get a understanding of our individual consultants potential value contribution | Accepted | Defer | |
+|3|Business Owner|to detailed show case the expertise and experience of our employees | existing and potential clients can get a understanding of our individual consultants potential value contribution | Deferred | Not Started | |
 |4|Business Owner|to have little to no recurring external charges for the product|I can leave it unattended and only work on it when I have spare time| Accepted | Done | Pre-existing Functionality |
 
 ## Stakeholder Requirement

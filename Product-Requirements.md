@@ -1,5 +1,5 @@
 
-# Product Users
+# Users
 
 * Internal
 	* Business Owner
@@ -9,9 +9,13 @@
 	* Client
 		* Existing Client
 		* Potential Client
-	* Student
+	* 3rd Party
 
-# High Level Requirements
+# Scenarios
+
+
+
+# Requirements
 
 ## Business Requirement
 | #|As a|I want|so that| Decision | Status | Comment |

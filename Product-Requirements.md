@@ -1,4 +1,16 @@
 
+# Product Users
+
+* Internal
+	* Business Owner
+	* Content Creator
+
+* External
+	* Client
+		* Existing Client
+		* Potential Client
+	* Student
+
 # High Level Requirements
 
 ## Business Requirement

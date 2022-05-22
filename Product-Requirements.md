@@ -12,9 +12,12 @@
 # Scenarios
 
 ### Prospect Client Evaluating Company Technical Competence
-The **Business Owner** is actively pursuing a commercial opportunity to provide technical advisory services to a company they have not previously worked with. The **Prospective Client** has heard the sales pitch, but have doubts whether it is just nice words or substance. The **Business Owner** tells the **Prospective Client** to have a look at some of the publications
+The **Business Owner** is actively pursuing a commercial opportunity to provide technical advisory services to a company they have not previously worked with. The **Prospective Client** has heard the sales pitch, but have doubts whether it is just nice words or substance. The **Business Owner** tells the **Prospective Client** to have a look at some of the publications on their home site for more detailed examples.
 
-###
+### A Prospect Client is Actively Looking for Suppliers with a Desired Competency
+**Positive Use Case -**  A **Prospect Client** is searching their extended network for new suppliers that can help them with their specific problem. While researching the company, they see content related to their specific problem and immediately see that there is potential opportunity for the companies to cooperate. Hence saving time and effort for both Client and Supplier.
+
+**Negative Use Case -** A **Prospect Client** is searching their extended network for new suppliers that can help them with their specific problem. While researching the company, they see the content does _not_ relate to their specific problem and immediate write the company off as a potential supplier. Hence saving time and effort for both Client and Supplier perusing an opportunity that would not be fruitful.
 
 # Requirements
 

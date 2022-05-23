@@ -10,15 +10,99 @@ According to the [6 Pillars of the AWS Well Architected Framework](https://aws.a
 
 ### Product Situational Statement
 
+#### Product Requirements
+
+The following details the high level Business and Stakeholder requirements to the Product as of **May 23rd 2023** and will act as the base line for this Product Situational Statement.
+
+## Business Requirement
+* **As a** Business Owner, **I want** to be able to publicly showcase how we are, what we stand for, and why we exist, **so that** both people familiar and unfamiliar with us have an opportunity to know us.
+	* **Decision:** Accepted
+	* **Status:** Done 
+	* **Comment:** Pre-existing Functionality
+	* **Assessment:** Satisfactory 
+		* The public facing web page show the required content and have the minimum required user experience.
+		* Initial loading of the page is slow due to resources required to render and the size of images. This could be improved
+* **As a** Business Owner, **I want** to detailed show case the expertise of company, **so that** existing and potential clients can feel assured that there is substance to our promises.
+	* **Decision:** Accepted
+	* **Status:** Done 
+	* **Comment:** Pre-existing Functionality
+	* **Assessment:** Satisfactory
+		* The public facing web page have a publication section for show casing misc. content to 
+* **As a** Business Owner, **I want** to detailed show case the expertise and experience of our employees, **so that** existing and potential clients can get a understanding of our individual consultants potential value contribution.
+	* **Decision:** Deferred
+	* **Status:** Not Started
+	* **Assessment:** Not satisfactory - workaround provided
+		* The public facing web page direct to the individual employees LinkedIn pages which in turn show case their expertise and experience.
+* **As a** Business Owner, **I want** to have little to no recurring external charges for the product, **so that** I can leave it unattended and only work on it when I have spare time.
+	* **Decision:** Accepted
+	* **Status:** Done
+	* **Comment:** Pre-existing Functionality
+	* **Assessment:** Satisfactory
+		* The primary recurring cost is the yearly renewal of the domain register. 
+		* The cost associated with hosting the web page in AWS S3 is minimal.
+		* The equipment used to build and develop the solution does not require any additional cost.
+* **As a** Business Owner, **I want** our public content to be reusable or useful for others, **so that** we show that we practice what we preach.
+	* **Decision:** Accepted
+	* **Status:** Not stated
+	* **Assessment:** Not satisfactory
+		* The solution is only know to the people that made it. Although some of the principles could be reverse engineered, it does not allow for easy 
+* **As a** Business Owner, **I want** it to be easy for potential clients to contact us, **so that** we do not miss opportunities to grow the business.
+	* **Decision:** Accepted
+	* **Status:** Not stated 
+	* **Assessment:** Not satisfactory - missing functionality
+		* The public facing web page lists contact information which allows potential clients to contact.
+		* The public facing web page has a contact form, but it is not connected to any backend. This may cause user discomfort as has no functionality to "fake" a missing backend or provide user feedback about its lack of functionality.
+
+## Stakeholder Requirement
+* **As a** Tech Lead, **I want** the solution to have minimal operational maintenance needs, **so that** I can confidently can focus my efforts on other initiatives while being assured the solution is operational.
+	* **Decision:** Accepted
+	* **Status** Done 
+	* **Comment:** Pre-existing functionality - use of static file hosting
+	* **Assessment:**
+* **As a** Tech Lead, **I want** the deployment of the solution to have minimal operation needs, **I want** that I can trust that the content creator can do the job , **so that** without my help.
+	* **Decision:** Accepted
+	* **Status** Done
+	* **Comment:** Pre-existing functionality - Bash Deployment Script
+	* **Assessment:**
+* **As a** Content Creator, **I want** the content to be reusable in many contexts, **so that** I don't have to repeat my efforts and spend considerable time managing the same content.
+	* **Decision:** Accepted
+	* **Status** Done
+	* **Comment:** Using Markdown
+	* **Assessment:**
+* **As a** Content Creator, **I want** to be able to reuse stock photos, image tags and descriptions, **so that** I don't have to repeat myself.
+	* **Decision:** Accepted
+	* **Status** Done
+	* **Comment:** Pre-existing functionality - JSON file
+	* **Assessment:**
+* **As a** Content Creator, **I want** to be able to define and inject graphical content using PlantUML, **so that** I can refine the content without having to re-render, update image, and know where it is used.
+	* **Decision:** Accepted
+	* **Status** Not Started
+	* **Assessment:**
+* **As a** Content Creator, **I want** to be able to set into production content changes without the help from the Tech Lead, **so that** that the business can use the Tech Leads time at more value creating efforts.
+	* **Decision:** Accepted
+	* **Status** Done
+	* **Comment:** Pre-existing functionality - Bash Script 
+	* **Assessment:**
+* **As a** Content Creator, **I want** to be able to see the effects of my changes in a safe manner before publishing, **so that** I don't inadvertently publish erroneous or bad content.
+	* **Decision:** Accepted
+	* **Status** Done
+	* **Comment:** Pre-existing functionality
+	* **Assessment:**
+* **As a** Potential Client, **I want** to easily be able to contact the business, **so that** we investigate if we have a opportunity to cooperate.
+	* **Decision:** Accepted
+	* **Status** Not stated
+	* **Assessment:**
+
+
 #### Assessment
 
 ### Architectural Situational Statement
 
 It is currently a combination of:
 * a Node Express.JS web server for rendering and content testing
-* a Github Repository for Content Management with a content three builder
+* a GitHub Repository for Content Management with a content three builder
 * a Web Crawler Utility to scrape the web server to static files and modifying URL endpoints to satisfy static hosting  
-* a bash CI/CD Pipeline to monitor applicable Github Repositories for changes and push to production.
+* a bash CI/CD Pipeline to monitor applicable GitHub Repositories for changes and push to production.
 * AWS S3 Static Hosting with AWS Route 53 Routing (and previously CloudFront for HTTPS)
 
 It currently consist of 4 Github Repositories with the following primary functions and responsibilities:
@@ -94,4 +178,4 @@ Document, Design, Develop and Deploy a Continuous Integration and Continuous Dep
 
 ## Responsibilities
 
-The project only have one partisipant, but it is performed as multiple roles exist. The reasoning for this is that this is partly considered a Spike or training exercise for to be used as inspiration for other. 
+The project only have one participant, but it is performed as multiple roles exist. The reasoning for this is that this is partly considered a Spike or training exercise for to be used as inspiration for other. 

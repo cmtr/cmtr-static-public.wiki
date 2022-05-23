@@ -58,26 +58,40 @@ The following details the high level Business and Stakeholder requirements to th
 	* **Decision:** Accepted
 	* **Status** Done 
 	* **Comment:** Pre-existing functionality - use of static file hosting
-	* **Assessment:**
-* **As a** Tech Lead, **I want** the deployment of the solution to have minimal operation needs, **I want** that I can trust that the content creator can do the job , **so that** without my help.
+	* **Assessment:** Satisfactory
+		* The solution is statically hosted and does not require any interventions in order to continiue operating.
+* **As a** Tech Lead, **I want** the deployment of the solution to have minimal operation needs, **so that** I can trust that the content creator can do the job without my help.
 	* **Decision:** Accepted
 	* **Status** Done
 	* **Comment:** Pre-existing functionality - Bash Deployment Script
-	* **Assessment:**
+	* **Assessment:** Not satisfactory
+		* The solution can today only be deployed by the Tech Lead (as the bash script is run locally through the terminal)
+		* The script can be automated to run as a chron job on a dedicated server, but the dedicated build server is not been provided the appropriate credentials for this.
+		* Extending the CMS model usually requires code change to the model builder code, which the tech lead have to implement
 * **As a** Content Creator, **I want** the content to be reusable in many contexts, **so that** I don't have to repeat my efforts and spend considerable time managing the same content.
 	* **Decision:** Accepted
 	* **Status** Done
 	* **Comment:** Using Markdown
-	* **Assessment:**
+	* **Assessment:** Satisfactory - needs improvements
+		* The content is reusable, but there is high coupling between the CRM content structure and the templates used. 
+		* Extending the CMS model usually requires code change to the model builder code, which the tech lead have to implement.
+		* As the amount of content have grown keeping control of the relations is becoming increasingly difficult.
 * **As a** Content Creator, **I want** to be able to reuse stock photos, image tags and descriptions, **so that** I don't have to repeat myself.
 	* **Decision:** Accepted
 	* **Status** Done
 	* **Comment:** Pre-existing functionality - JSON file
-	* **Assessment:**
+	* **Assessment:** Satisfactory - needs improvements
+		* The stock photo meta data is saved in a custom JSON file and requires a that the corresponding photos is stored in a given location.
+		* A custom script is developed and stored the photo folder for forcing the pictures to only have lower case names
+		* As the amount of stock photos grow keeping control of the relations is becoming increasingly difficult.
+		* The current solution only accepts one picture size which is affecting the load time of the page towards the user.
 * **As a** Content Creator, **I want** to be able to define and inject graphical content using PlantUML, **so that** I can refine the content without having to re-render, update image, and know where it is used.
 	* **Decision:** Accepted
 	* **Status** Not Started
-	* **Assessment:**
+	* **Assessment:** Not Satisfactory
+		* No support for this is provided
+		* Seems to be a popular request online and many potential hacky was of doing it.
+		* Important in order to propperly display relations, architectural setups, etc. required to meet the business objective of displaying the company competence and expertise.
 * **As a** Content Creator, **I want** to be able to set into production content changes without the help from the Tech Lead, **so that** that the business can use the Tech Leads time at more value creating efforts.
 	* **Decision:** Accepted
 	* **Status** Done
@@ -87,11 +101,16 @@ The following details the high level Business and Stakeholder requirements to th
 	* **Decision:** Accepted
 	* **Status** Done
 	* **Comment:** Pre-existing functionality
-	* **Assessment:**
+	* **Assessment:** Not satisfactory
+		* The solution can today only be deployed by the Tech Lead (as the bash script is run locally through the terminal)
+		* The script can be automated to run as a chron job on a dedicated server, but the dedicated build server is not been provided the appropriate credentials for this.
+		* Extending the CMS model usually requires code change to the model builder code, which the tech lead have to implement
 * **As a** Potential Client, **I want** to easily be able to contact the business, **so that** we investigate if we have a opportunity to cooperate.
 	* **Decision:** Accepted
 	* **Status** Not stated
-	* **Assessment:**
+	* **Assessment:** Not satisfactory - missing functionality
+		* The public facing web page lists contact information which allows potential clients to contact.
+		* The public facing web page has a contact form, but it is not connected to any backend. This may cause user discomfort as has no functionality to "fake" a missing backend or provide user feedback about its lack of functionality.
 
 
 #### Assessment

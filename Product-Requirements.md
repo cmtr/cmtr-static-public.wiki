@@ -29,20 +29,23 @@ The **Business Owner** is actively pursuing a commercial opportunity to provide 
 The following details the high level Business and Stakeholder requirements to the Product. Solutions, Transition, Project and Quality Requirements will be elaborated and detailed on a Project level.
 
 ## Business Requirement
-| #|As a|I want|so that| Decision | Status | Comment |
+| # | As a | I want | so that | Decision | Status | Comment |
 | --- | --- | --- | --- | --- | --- | --- |
-|1|Business Owner|to be able to publicly showcase how we are, what we stand for, and why we exist|both people familiar and unfamiliar with us have an opportunity to know us.| Accept | Done |Pre-existing Functionality |
-|2|Business Owner|to detailed show case the expertise of company | existing and potential clients can feel assured that there is substance to our promises | Accepted | Done | Pre-existing Functionality |
-|3|Business Owner|to detailed show case the expertise and experience of our employees | existing and potential clients can get a understanding of our individual consultants potential value contribution | Deferred | Not Started | |
-|4|Business Owner|to have little to no recurring external charges for the product|I can leave it unattended and only work on it when I have spare time| Accepted | Done | Pre-existing Functionality |
+| 1 | Business Owner | to be able to publicly showcase how we are, what we stand for, and why we exist|both people familiar and unfamiliar with us have an opportunity to know us | Accept | Done |Pre-existing Functionality |
+| 2 | Business Owner | to detailed show case the expertise of company | existing and potential clients can feel assured that there is substance to our promises | Accepted | Done | Pre-existing Functionality |
+| 3 | Business Owner | to detailed show case the expertise and experience of our employees | existing and potential clients can get a understanding of our individual consultants potential value contribution | Deferred | Not Started | |
+| 4 | Business Owner | to have little to no recurring external charges for the product | I can leave it unattended and only work on it when I have spare time| Accepted | Done | Pre-existing Functionality |
+| 5 | Business Owner | our public content to be reusable or useful for others | we show that we practice what we preach| Accepted | Not stated | |
+|6| Business Owner | it to be easy for potential clients to contact us | we do not miss opportunities to grow the business | Accepted | Not stated | | 
 
 ## Stakeholder Requirement
-| #|As a|I want|so that| Decision | Status | Comment |
+| # | As a | I want | so that | Decision | Status | Comment |
 | --- | --- | --- | --- | --- | --- | --- |
-|1|Tech Lead|the solution to have minimal operational maintenance needs|I can confidently can focus my efforts on other initiatives while being assured the solution is operational| Accepted | Done | Pre-existing functionality - use of static file hosting |
-|2|Tech Lead|the deployment of the solution to have minimal operation needs|that I can trust that the content creator can do the job without my help| Accepted | Done | Pre-existing functionality - Bash Deployment Script |
-|3| Content Creator | the content to be reusable in many contexts | I dont have to repeat my efforts and spend considerable time managing the same content | Accepted | Done | Using Markdown |
-|4| Content Creator | to be able to reuse stock photos, image tags and descriptions| I dont have to repeat myself| Accepted | Done | Pre-existing functionality - JSON file|
-|5| Content Creator | to be able to define and inject graphical content using PlantUML | I can refine the content without having to re-render, update image, and know where it is used | Accepted | Not Started | |
-|6| Content Creator | to be able to set into production content changes without the help from the Tech Lead | that the business can use the Tech Leads time at more value creating efforts | Accepted | Done | Pre-existing functionality - Bash Script | 
-|7| Content Creator | to be able to see the effects of my changes in a safe manner before publishing | I dont inadvertently publish erroneous or bad content | Accepted | Done | Pre-existing functionality | 
+| 1 | Tech Lead | the solution to have minimal operational maintenance needs | I can confidently can focus my efforts on other initiatives while being assured the solution is operational| Accepted | Done | Pre-existing functionality - use of static file hosting |
+| 2 | Tech Lead |the deployment of the solution to have minimal operation needs | that I can trust that the content creator can do the job without my help| Accepted | Done | Pre-existing functionality - Bash Deployment Script |
+| 3 | Content Creator | the content to be reusable in many contexts | I dont have to repeat my efforts and spend considerable time managing the same content | Accepted | Done | Using Markdown |
+| 4 | Content Creator | to be able to reuse stock photos, image tags and descriptions | I dont have to repeat myself| Accepted | Done | Pre-existing functionality - JSON file|
+| 5 | Content Creator | to be able to define and inject graphical content using PlantUML | I can refine the content without having to re-render, update image, and know where it is used | Accepted | Not Started | |
+| 6 | Content Creator | to be able to set into production content changes without the help from the Tech Lead | that the business can use the Tech Leads time at more value creating efforts | Accepted | Done | Pre-existing functionality - Bash Script | 
+| 7 | Content Creator | to be able to see the effects of my changes in a safe manner before publishing | I dont inadvertently publish erroneous or bad content | Accepted | Done | Pre-existing functionality |
+| 8 | Potential Client | to easily be able to contact the business | we investigate if we have a opportunity to cooperate | Accepted | Not stated | |

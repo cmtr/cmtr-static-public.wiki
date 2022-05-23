@@ -14,7 +14,7 @@ According to the [6 Pillars of the AWS Well Architected Framework](https://aws.a
 
 The following details the high level Business and Stakeholder requirements to the Product as of **May 23rd 2023** and will act as the base line for this Product Situational Statement.
 
-## Business Requirement
+##### Business Requirement
 * **As a** Business Owner, **I want** to be able to publicly showcase how we are, what we stand for, and why we exist, **so that** both people familiar and unfamiliar with us have an opportunity to know us.
 	* **Decision:** Accepted
 	* **Status:** Done 
@@ -53,7 +53,7 @@ The following details the high level Business and Stakeholder requirements to th
 		* The public facing web page lists contact information which allows potential clients to contact.
 		* The public facing web page has a contact form, but it is not connected to any backend. This may cause user discomfort as has no functionality to "fake" a missing backend or provide user feedback about its lack of functionality.
 
-## Stakeholder Requirement
+##### Stakeholder Requirement
 * **As a** Tech Lead, **I want** the solution to have minimal operational maintenance needs, **so that** I can confidently can focus my efforts on other initiatives while being assured the solution is operational.
 	* **Decision:** Accepted
 	* **Status** Done 

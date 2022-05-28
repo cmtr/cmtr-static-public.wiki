@@ -45,7 +45,7 @@ The following details the high level Business and Stakeholder requirements to th
 | 2 | Tech Lead |the deployment of the solution to have minimal operation needs | that I can trust that the content creator can do the job without my help| Accepted | Done | Pre-existing functionality - Bash Deployment Script |
 | 3 | Content Creator | the content to be reusable in many contexts | I dont have to repeat my efforts and spend considerable time managing the same content | Accepted | Done | Using Markdown |
 | 4 | Content Creator | to be able to reuse stock photos, image tags and descriptions | I dont have to repeat myself| Accepted | Done | Pre-existing functionality - JSON file|
-| 5 | Content Creator | to be able to define and inject graphical content using PlantUML | I can refine the content without having to re-render, update image, and know where it is used | Accepted | Not Started | |
+| 5 | Content Creator | to be able to define and inject graphical content using PlantUML | I can refine the content without having to re-render, update image, and know where it is used | Deferred | Not Started | |
 | 6 | Content Creator | to be able to set into production content changes without the help from the Tech Lead | that the business can use the Tech Leads time at more value creating efforts | Accepted | Done | Pre-existing functionality - Bash Script | 
 | 7 | Content Creator | to be able to see the effects of my changes in a safe manner before publishing | I dont inadvertently publish erroneous or bad content | Accepted | Done | Pre-existing functionality |
 | 8 | Potential Client | to easily be able to contact the business | we investigate if we have a opportunity to cooperate | Accepted | Not stated | |

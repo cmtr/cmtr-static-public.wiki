@@ -27,7 +27,7 @@ The following details the high level Business and Stakeholder requirements to th
 	* **Status:** Done 
 	* **Comment:** Pre-existing Functionality
 	* **Assessment:** Satisfactory
-		* The public facing web page have a publication section for show casing misc. content to 
+		* The public facing web page have a publication section for show casing misc. content too
 * **As a** Business Owner, **I want** to detailed show case the expertise and experience of our employees, **so that** existing and potential clients can get a understanding of our individual consultants potential value contribution.
 	* **Decision:** Deferred
 	* **Status:** Not Started
@@ -86,7 +86,7 @@ The following details the high level Business and Stakeholder requirements to th
 		* As the amount of stock photos grow keeping control of the relations is becoming increasingly difficult.
 		* The current solution only accepts one picture size which is affecting the load time of the page towards the user.
 * **As a** Content Creator, **I want** to be able to define and inject graphical content using PlantUML, **so that** I can refine the content without having to re-render, update image, and know where it is used.
-	* **Decision:** Accepted
+	* **Decision:** Deferred
 	* **Status** Not Started
 	* **Assessment:** Not Satisfactory
 		* No support for this is provided
@@ -96,7 +96,10 @@ The following details the high level Business and Stakeholder requirements to th
 	* **Decision:** Accepted
 	* **Status** Done
 	* **Comment:** Pre-existing functionality - Bash Script 
-	* **Assessment:**
+	* **Assessment:** Not satisfactory
+		* The solution can today only be deployed by the Tech Lead (as the bash script is run locally through the terminal)
+		* The script can be automated to run as a chron job on a dedicated server, but the dedicated build server is not been provided the appropriate credentials for this.
+		* Extending the CMS model usually requires code change to the model builder code, which the tech lead have to implement
 * **As a** Content Creator, **I want** to be able to see the effects of my changes in a safe manner before publishing, **so that** I don't inadvertently publish erroneous or bad content.
 	* **Decision:** Accepted
 	* **Status** Done
@@ -114,6 +117,11 @@ The following details the high level Business and Stakeholder requirements to th
 
 
 #### Assessment
+
+Most of the high impact **Business Requirements** meets minimum requirements (although some through a workaround). The most critical - from a user and image factor - is the missing functionality associated with the contact form. This should be top priority to establish.
+
+Most of the **Stakeholder Requirements** is Not Satisfactory as it have a low degree of user focus. The Tech Lead in particular is critical to all deployments. As the solutions grows in complexity and a focus on separating the roles of the Tech Lead and Content Creator becomes clearer, this needs to be addressed. The main objective should be to liberate the Tech Lead from a publication event.
+
 
 ### Architectural Situational Statement
 
@@ -137,7 +145,9 @@ It currently consist of 4 Github Repositories with the following primary functio
 	* **Function:** Represents the View and Controller of the MVC-pattern as well as Static Content Host. 
 	* **Language:** JavaScript, Node.JS, Express.JS, HTML, EJS
 	* **Assessment:** Needs enhancement
-		* 
+		* This both functions as a static host and a rendering service. This results in allot of duplicate data traffic in the deployment phase.
+		* It can be enhanced to be it's own service for hosting the web site.
+		* Has potential, but needs enhancements,
 * [cms-public](https://github.com/cmtr/cms-public)
 	* **Function:** Represents the Model of the MVC-pattern
 	* **Language:** JSON, JavaScript, Node.JS
@@ -157,6 +167,7 @@ It currently consist of 4 Github Repositories with the following primary functio
 
 #### Assessment
 
+The solutions and architecture clearly shows that it's developed without much concern under agile conditions with focus on solving individual problems as the come. As it has grow, this have resulted in technical debt that needs to be addressed in order to be extended with additional functionality. The two most messy components that needs addressing is the extraction (page-crawler) and the cms (content).
 
 
 ### Architecture Requirements
@@ -172,29 +183,9 @@ According to the [6 Pillars of the AWS Well Architected Framework](https://aws.a
 | Cost Optimisation | **High** | Time for developing the solution is valued low (hobby), but the cost of operating is valued high. The solution should have little to no operational costs in case it is shelved for extended periods.  |
 | Sustainability | **Medium** | Not a priority in itself, but partly a consequence of the Cost Optimisation priority. Shared resources should be used where possible and beneficial. |
 
+## Recommendation
 
-# Project Charter
-
-The DevOps World is big and scope creep is very tempting. In order to have a clear end for the project, it will be limited to the most basic DevOps Principles (MVP - Minimum Viable Product). 
-
-## Project Objectives
-
-High Level Objectives:
-* The primary objective of this project is to provide the project owner with a self managed real world use case utilising DevOps Principles in the Application Development and Management of a system.  
-* The secondary objective of this project is to provide the system owner with a Continuous Integration and Continuous Deployment Pipeline - and accompanying Governance - to meet the systems future needs.
-* The tertiary objective of this project is to provide a reference for others with hosting needs and high financial cost constraints (such as Charitable or Voluntary Organisations, NGOs, or people trying to increase the IT competency).
-
-## Scope
-
-Document, Design, Develop and Deploy a Continuous Integration and Continuous Deployment Pipeline for the CMTr Public Website - using primarily free and serverless resources - that meets the current business needs of the Website and can be extended to meet future needs without rework.
-
-### Out of Scope
-* Database - The project will not extend the current implementation to include a Database
-	* The current implementation of the CMS System do not have a Database backing the content. 
-* Identity Access Management - The
-	* The current implementation of the CMS and Deployment system is protected by Github and AWS Access Management. 
-
-
-## Responsibilities
-
-The project only have one participant, but it is performed as multiple roles exist. The reasoning for this is that this is partly considered a Spike or training exercise for to be used as inspiration for other. 
+Based on the current situational statement, the following problems should be addressed (in prioritized order):
+* Freeing the Tech Lead from the task of setting new content to production (i.e. automating the deployment pipeline)
+* Add missing capabilities in relations to the Contact Form
+* Structure the Content to enable the Content Creator to do more and allow for reusable content (i.e. reducing coupling with the public web site)

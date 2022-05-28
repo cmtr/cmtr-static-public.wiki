@@ -179,13 +179,17 @@ According to the [6 Pillars of the AWS Well Architected Framework](https://aws.a
 | Operational Excellence | **High** | The solution should require minimal operational involvement and no day-to-day activities. |
 | Security | **Low** | All content is public and suppliers have limits associated with the (free) processing resources. The consequences of an attack is low. |
 | Reliability | **High** | Visitors may be infrequent and first time visitors. It is important to provide a positive first impression. There may not be a chance for a second. |
-| Performance Efficiency | **Low** | The user facing reliability is high and performance is important to provide an outward facing good experience. The same curtesy is not afforded to the maintainers and developers of the solution. The frequency of update is low, as is the time of a update to become live. |
+| Performance Efficiency | **Low** | The user facing reliability is high and performance is important to provide an outward facing good experience. The same courtesy is not afforded to the maintainers and developers of the solution. The frequency of update is low, as is the time of a update to become live. |
 | Cost Optimisation | **High** | Time for developing the solution is valued low (hobby), but the cost of operating is valued high. The solution should have little to no operational costs in case it is shelved for extended periods.  |
 | Sustainability | **Medium** | Not a priority in itself, but partly a consequence of the Cost Optimisation priority. Shared resources should be used where possible and beneficial. |
 
+## Prioritization
+
+The benefits of the solution is relative low with regards to user visitation and business lead generation. The focus of activities should be addressing the minimum requirements of user for web sites (i.e. that it works) and reducing the workload of it's maintenance. Thus there is no room for Technical improvements for the sake of technical improvements or experimentation. 
+
 ## Recommendation
 
-Based on the current situational statement, the following problems should be addressed (in prioritized order):
+Based on the current situational statement and the business prioritization, the following problems should be addressed (in prioritized order):
 * Freeing the Tech Lead from the task of setting new content to production (i.e. automating the deployment pipeline)
 * Add missing capabilities in relations to the Contact Form
-* Structure the Content to enable the Content Creator to do more and allow for reusable content (i.e. reducing coupling with the public web site)
+* Structuring the Content to enable the Content Creator to do more and allow for reusable content (i.e. reducing coupling with the public web site)

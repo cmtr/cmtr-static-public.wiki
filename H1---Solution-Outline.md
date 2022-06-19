@@ -18,6 +18,11 @@ We are thus back to continuing using the deployment script as before. We should 
 * Simplify and automate the deployment script so that the content creator themselves can trigger it.
 * Teach the Content Creators how to trigger it.
 
+## Tasks
+* #1
+* #3
+* #6
+
 # Add missing capabilities for Contact Form
 
 The minimum required functionality is that a email is sent to the web page administrator so they can take action. Functionality of life cycle management of the request would be nice, but with the expected amount of contact request being low, the cost benefit evaluation does not allow for it.

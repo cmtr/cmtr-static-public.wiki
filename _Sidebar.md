@@ -8,3 +8,4 @@
 	* [Horizon 1](https://github.com/cmtr/cmtr-static-public/wiki/H1---Horizon)
 		* [Business Case](https://github.com/cmtr/cmtr-static-public/wiki/H1---Business-Case)
 		* [Project Charter](https://github.com/cmtr/cmtr-static-public/wiki/H1---Project-Charter)
+		* [Solution Outline](https://github.com/cmtr/cmtr-static-public/wiki/H1---Solution-Outline)
